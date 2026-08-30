@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+.env.*
+
+# RAG generated data
+.rag_data/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Knowledge files - keep only .gitkeep
+knowledge/*
+!knowledge/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
